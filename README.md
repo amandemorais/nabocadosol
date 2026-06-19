@@ -1,0 +1,2 @@
+# nabocadosol
+o primeiro repositório
